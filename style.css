@@ -124,3 +124,25 @@
 .lead-service{margin-bottom:2rem}
 .lead-service h3{font-size:1.45rem;margin-bottom:.55em}
 .lead-service p{color:#554963;max-width:54ch}
+
+/* ==== Readability pass 2026-11-30: descriptions and captions ==== */
+.hero p, .service p, .case p, .bio p, .contact p { line-height: 1.9; }
+.yosakoi-copy p { font-size: clamp(1.125rem, 2vw, 1.25rem); line-height: 1.9; }
+.yosakoi-services { font-size: 1.0625rem; line-height: 1.85; }
+.services-video figcaption { font-size: 1.125rem; line-height: 1.85; }
+.case-details dt { font-size: 1.0625rem; }
+.case-details dd { font-size: 1.0625rem; line-height: 1.85; }
+.basket-gallery figcaption { font-size: 1rem; line-height: 1.7; }
+.brochure-image figcaption { font-size: 1.0625rem; }
+.flow { font-size: 1.0625rem; }
+.jump a { font-size: .95rem; }
+.bottom { font-size: .95rem; }
+@media (max-width: 900px) {
+  .yosakoi-copy p { font-size: 1.1875rem; }
+  .yosakoi-services { font-size: 1.125rem; }
+  .services-video figcaption { font-size: 1.1875rem; }
+  .case-details dt, .case-details dd { font-size: 1.125rem; }
+  .basket-gallery figcaption { font-size: 1.0625rem; }
+  .jump a { font-size: 1rem; padding: .55rem .95rem; }
+  .bottom { font-size: 1rem; }
+}
