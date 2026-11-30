@@ -114,3 +114,6 @@
 .services-video { margin: 0 0 1.75rem; }
 .services-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: .75rem; background: var(--deep); }
 .services-video figcaption { margin-top: .6rem; color: #554963; font-size: 1.0625rem; }
+
+.services-video.portrait { max-width: 340px; }
+.services-video.portrait video { aspect-ratio: 9 / 16; }
