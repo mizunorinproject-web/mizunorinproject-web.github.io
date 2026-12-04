@@ -150,6 +150,7 @@
 .hero-face{display:flex;align-items:center;gap:1rem;margin-bottom:1.6rem}
 .hero-face img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--pink);flex:none}
 .hero-face .face-name{font-weight:800;font-size:1.05rem;color:#fff5fb;margin-bottom:.2rem}
+.hero-face .face-title{color:var(--pink);font-weight:700;font-size:.92rem;letter-spacing:.1em;margin-bottom:.35rem}
 .hero-face p{color:#ead9ee;font-size:.98rem;line-height:1.7}
 .back-nav{display:flex;gap:.65rem;flex-wrap:wrap;margin-bottom:1.6rem}
 .works-bottom-nav{display:flex;justify-content:center;margin-top:2.4rem}
