@@ -1,58 +1,16 @@
 <!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FUTAMEN 二面 | MIZUNO RIN PROJECT</title>
-<meta name="description" content="二つの世界観ギャラリーサイト FUTAMEN。境界を左右に動かして、青刃と緋色を比較できます。">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#07151a;color:#f4efe6;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
-a{color:inherit}header{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;letter-spacing:.18em;font-size:13px}
-nav a{margin-left:22px;text-decoration:none;opacity:.85}.hero{padding:5vh 6vw 4vh;text-align:center}
-.hero p{letter-spacing:.35em;color:#9fd8d2;font-size:13px}h1{font-size:clamp(56px,13vw,150px);line-height:1;margin:.1em 0;letter-spacing:.08em}
-.hero .sub{font-size:clamp(18px,3vw,28px);letter-spacing:.2em}.lead{max-width:760px;margin:28px auto;line-height:2;color:#e8e0d0}
-section{padding:56px 6vw;max-width:1180px;margin:auto}h2{font-size:clamp(30px,5vw,52px);letter-spacing:.12em}
-.compare{--pos:50%;position:relative;height:min(72vh,720px);min-height:420px;overflow:hidden;border:1px solid #ffffff33;border-radius:18px;touch-action:none;cursor:ew-resize;user-select:none;background:#10262c}
-.layer{position:absolute;inset:0;background-image:url("assets/futamen-preview-safe.jpg");background-size:200% 100%;background-repeat:no-repeat;pointer-events:none}
-.layer.left{background-position:0% center}.layer.right{background-position:100% center;clip-path:inset(0 0 0 var(--pos))}
-.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
-.handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#fff;color:#123;display:grid;place-items:center;font-size:24px;box-shadow:0 6px 24px #0009}
-.tag{position:absolute;top:18px;padding:8px 14px;border-radius:999px;background:#000a;letter-spacing:.2em;pointer-events:none}.tag.l{left:18px}.tag.r{right:18px}
-input[type=range]{width:100%;margin:24px 0 8px;accent-color:#e8e0d0;height:32px}.hint{text-align:center;opacity:.85;line-height:1.8}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.card{border:1px solid #ffffff2b;border-radius:16px;padding:28px;line-height:1.9;background:#ffffff08}
-.card h3{letter-spacing:.25em}.btn{display:inline-block;margin-top:18px;padding:16px 26px;border-radius:999px;background:#f4efe6;color:#10262c;text-decoration:none;font-weight:700;letter-spacing:.08em}
-footer{padding:48px 6vw;text-align:center;opacity:.8;line-height:2}
-</style>
-</head>
-<body>
-<header><a href="index.html" style="text-decoration:none">MIZUNO RIN PROJECT</a><nav><a href="#boundary">境界</a><a href="#seiha">青刃</a><a href="#hiiro">緋色</a><a href="#video360">360°</a><a href="works.html#futamen">制作実績へ戻る</a></nav></header>
-<main>
-<div class="hero"><p>二つの世界観ギャラリーサイト</p><h1>FUTAMEN</h1><div class="sub">二面</div><p class="lead">一つの世界に、もう一つの顔がある。静寂の青刃と、情熱の緋色。境界を左右に動かして、二つの世界観を比べてください。</p></div>
-<section id="boundary"><h2>境界を動かす</h2><p>写真の上を左右にドラッグ（スマートフォンでは指でスライド）すると、青刃と緋色の境界が動きます。下のスライダーでも操作できます。</p>
-<div class="compare" id="compare" aria-label="青刃と緋色の左右比較">
-<div class="layer left"></div><div class="layer right"></div><div class="tag l">青刃 SEIHA</div><div class="tag r">緋色 HIIRO</div><div class="handle"><span>↔</span></div></div>
-<input id="range" type="range" min="0" max="100" value="50" aria-label="二つの世界観の境界">
-<p class="hint">境界の位置：<output id="out">50</output>%</p></section>
-<section><div class="cards">
-<article class="card" id="seiha"><h3>青刃 SEIHA</h3><p>静寂と精密さ。冷たい光の中で輪郭を研ぎ澄ます、もう一つの顔。</p></article>
-<article class="card" id="hiiro"><h3>緋色 HIIRO</h3><p>情熱と躍動。燃えるような色で世界を染める、もう一つの顔。</p></article>
-<article class="card"><h3>言葉</h3><p>二面は対立ではなく、同じ世界が持つ二つの表情です。境界を動かすたび、見え方が変わります。</p></article>
-</div></section>
+<meta name="description" content="二つの世界観ギャラリーサイト FUTAMEN。境界を左右に動かして青刃と花豹を比較できます。">
+<style>*{box-sizing:border-box}body{margin:0;background:#07151a;color:#f4efe6;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}a{color:inherit}header{display:flex;justify-content:space-between;padding:20px 6vw;letter-spacing:.18em;font-size:13px}nav a{margin-left:22px;text-decoration:none}.hero{padding:5vh 6vw 4vh;text-align:center}.hero p{letter-spacing:.35em;color:#9fd8d2;font-size:13px}h1{font-size:clamp(56px,13vw,150px);margin:.1em 0;letter-spacing:.08em}.sub{font-size:clamp(18px,3vw,28px);letter-spacing:.2em}.lead{max-width:760px;margin:28px auto;line-height:2}section{padding:56px 6vw;max-width:1180px;margin:auto}h2{font-size:clamp(30px,5vw,52px);letter-spacing:.12em}.compare{--pos:50%;position:relative;height:min(72vh,720px);min-height:420px;overflow:hidden;border:1px solid #fff3;border-radius:18px;touch-action:none;cursor:ew-resize;user-select:none}.layer{position:absolute;inset:0;background-image:url("assets/futamen-preview-safe.jpg");background-size:200% 100%;background-repeat:no-repeat;pointer-events:none}.left{background-position:0 center}.right{background-position:100% center;clip-path:inset(0 0 0 var(--pos))}.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;pointer-events:none}.handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#fff;color:#123;display:grid;place-items:center;font-size:24px}.tag{position:absolute;top:18px;padding:8px 14px;border-radius:999px;background:#000a;letter-spacing:.2em;pointer-events:none}.tag.l{left:18px}.tag.r{right:18px}input[type=range]{width:100%;margin:24px 0 8px;height:32px}.hint{text-align:center}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.card{border:1px solid #fff2;border-radius:16px;padding:28px;line-height:1.9;background:#fff1}.btn{display:inline-block;margin-top:18px;padding:16px 26px;border-radius:999px;background:#f4efe6;color:#10262c;text-decoration:none;font-weight:700}footer{padding:48px 6vw;text-align:center;line-height:2}</style></head>
+<body><header><a href="index.html">MIZUNO RIN PROJECT</a><nav><a href="#boundary">境界</a><a href="#seiha">青刃</a><a href="#kahyo">花豹</a><a href="#video360">360°</a><a href="works.html#futamen">制作実績へ戻る</a></nav></header>
+<main><div class="hero"><p>二つの世界観ギャラリーサイト</p><h1>FUTAMEN</h1><div class="sub">二面</div><p class="lead">一つの世界に、もう一つの顔がある。冷たい青刃と、華やかな花豹。境界を左右に動かして、二つの世界観を比べてください。</p></div>
+<section id="boundary"><h2>境界を動かす</h2><p>写真の上を左右にドラッグ（スマートフォンでは指でスライド）すると、青刃と花豹の境界が動きます。下のスライダーでも操作できます。</p>
+<div class="compare" id="compare" aria-label="青刃と花豹の左右比較"><div class="layer left"></div><div class="layer right"></div><div class="tag l">青刃 SEIHA</div><div class="tag r">花豹 KAHYŌ</div><div class="handle"><span>↔</span></div></div>
+<input id="range" type="range" min="0" max="100" value="50" aria-label="二つの世界観の境界"><p class="hint">境界の位置：<output id="out">50</output>%</p></section>
+<section><div class="cards"><article class="card" id="seiha"><h3>青刃 SEIHA</h3><p>静寂と精密さ。冷たい光の中で輪郭を研ぎ澄ます、もう一つの顔。</p></article><article class="card" id="kahyo"><h3>花豹 KAHYŌ</h3><p>華やかさと躍動。ピンクの花と豹の気配で世界を染める、もう一つの顔。</p></article><article class="card"><h3>言葉</h3><p>二面は対立ではなく、同じ世界が持つ二つの表情です。境界を動かすたび、見え方が変わります。</p></article></div></section>
 <section id="video360"><h2>360度動画</h2><p>360度動画を含む元のFUTAMENギャラリーは、こちらからご覧いただけます。</p><a class="btn" href="https://muse.ai/s/2tunoshi-jie-guan-giyararisaito-hn6xrxaxhxc8lwxx/MukVHZ2ZlFDFgzI6j1aRzIyiJJvfcWCUo5tLl06z9_A">360度動画と元のギャラリーを見る</a></section>
-<section><h2>招待</h2><p>二つの世界観を行き来する体験を、ぜひ境界スライダーと360度動画でお楽しみください。</p><a class="btn" href="works.html#futamen">制作実績へ戻る</a></section>
-</main>
+<section><h2>招待</h2><p>二つの世界観を行き来する体験を、境界スライダーと360度動画でお楽しみください。</p><a class="btn" href="works.html#futamen">制作実績へ戻る</a></section></main>
 <footer>FUTAMEN 二面<br>MIZUNO RIN PROJECT</footer>
-<script>
-(function(){
-var box=document.getElementById('compare'),range=document.getElementById('range'),out=document.getElementById('out'),dragging=false;
-function setPos(p){p=Math.max(0,Math.min(100,p));box.style.setProperty('--pos',p+'%');range.value=Math.round(p);out.textContent=Math.round(p);}
-function fromEvent(e){var r=box.getBoundingClientRect();setPos((e.clientX-r.left)/r.width*100);}
-box.addEventListener('pointerdown',function(e){dragging=true;box.setPointerCapture(e.pointerId);fromEvent(e);e.preventDefault();});
-box.addEventListener('pointermove',function(e){if(dragging)fromEvent(e);});
-['pointerup','pointercancel'].forEach(function(t){box.addEventListener(t,function(){dragging=false;});});
-range.addEventListener('input',function(){setPos(Number(range.value));});
-setPos(50);
-})();
-</script>
-</body>
-</html>
+<script>(function(){var box=document.getElementById('compare'),range=document.getElementById('range'),out=document.getElementById('out'),dragging=false;function setPos(p){p=Math.max(0,Math.min(100,p));box.style.setProperty('--pos',p+'%');range.value=Math.round(p);out.textContent=Math.round(p);}function fromEvent(e){var r=box.getBoundingClientRect();setPos((e.clientX-r.left)/r.width*100);}box.addEventListener('pointerdown',function(e){dragging=true;box.setPointerCapture(e.pointerId);fromEvent(e);e.preventDefault();});box.addEventListener('pointermove',function(e){if(dragging)fromEvent(e);});['pointerup','pointercancel'].forEach(function(t){box.addEventListener(t,function(){dragging=false;});});range.addEventListener('input',function(){setPos(Number(range.value));});setPos(50);})();</script>
+</body></html>
