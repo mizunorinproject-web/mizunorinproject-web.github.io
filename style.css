@@ -161,3 +161,4 @@
 @media(max-width:760px){.hero-face img{width:84px;height:84px}}
 
 .protected-img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.reveal{transform:translate3d(0,24px,0);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}.reveal.in{transform:translate3d(0,0,0)}a,button,.preview,.case,.service-card{transition-timing-function:cubic-bezier(.22,.61,.36,1)}}
